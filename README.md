@@ -20,8 +20,8 @@ Currently pursuing an **M.Sc. in Data Science at Universidad Cristóbal Colón**
 
 - **Multi-tenant backend systems:** Implemented authentication, role-based access, and tenant isolation using FastAPI, PostgreSQL Row-Level Security, and AWS Cognito.
 
-- **Cloud services and payments:** Deployed a Flask API on AWS with JWT authentication and an OpenAPI contract, and integrated Stripe payments into a Java/Quarkus marketplace.
-
+- **Cloud services and payments:** Built and hardened a 5-microservice Java 21/Quarkus backend for a home-services marketplace on Google Cloud (Cloud Run, Pub/Sub, PostgreSQL/PostGIS), integrating Peiix payments, provider payouts with encrypted bank data, and Firebase/OIDC auth.
+  
 - **Data automation:** Built Python ETL pipelines combining **5+ data sources** and automated a daily data collection process, reducing execution time from **30 minutes to under 10 seconds**.
 
 - **Offline-first business software:** Delivered a desktop application using React, Electron, Flask, and SQLite, with historical cost tracking and calculations that work without an internet connection.
